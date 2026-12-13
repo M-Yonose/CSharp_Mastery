@@ -1,6 +1,4 @@
-﻿
-
-using ReflectionExample;
+﻿using ReflectionExample;
 using System.Reflection;
 
 IProduct product = DataSender.SendData();
